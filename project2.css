@@ -1,0 +1,120 @@
+body {
+    background: linear-gradient(to right, #ff6b6b, #4cc9f0);
+
+}
+
+
+#parnts {
+    background-color: #ffffff;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-size: 28px;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #4e9fd4;
+}
+
+
+#add {
+    width: 45px;
+    height: 45px;
+    background-color: #64a8d6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background-color 0.2s;
+    vertical-align: middle;
+}
+
+#add:hover {
+    background-color: #157abd;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    position: relative;
+    padding-left: 35px !important;
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #3498db;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 18px;
+    color: #292626;
+}
+li[style*="line-through"]::before{
+    content:"✓";
+    position: absolute;
+    left: 10px;
+    top: 50% !important;
+    transform: translateY(-50%);
+    color: #1bce65;
+    font-family: 20px;
+    font-weight: bold;
+    
+}
+
+li:hover {
+    background-color: #d4daf0;
+}
+
+
+li button {
+    background-color: #fd8f8f;
+    color: white;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s;
+    
+    text-decoration: none !important; 
+    display: inline-block !important;
+}
+
+li button:hover {
+    background-color: #d63031;
+    transform: rotate(180de);
+
+}
